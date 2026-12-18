@@ -26,6 +26,8 @@ because its send-back budget ran out. The run's [event log](docs/sample-output/e
 CI (milestones M1 to M4), then a redesign of the dashboard and these pictures (M6). The design, milestones and cost
 plan are in [docs/PLAN.md](docs/PLAN.md); the architecture is in [docs/architecture.md](docs/architecture.md).
 
+**Stack:** Python, LangGraph, an MCP research server, FastAPI, pytest and CI on the backend; Next.js and shadcn/ui for the dashboard.
+
 ## See it work
 
 ![The Run page mid-replay: a dark control room with spend, calls and progress at the top; three chapters moving through their stations on the assembly line, with counted loops where reviewers sent work back; a timeline of who worked when; and the activity feed](docs/screenshots/live-run.png)
